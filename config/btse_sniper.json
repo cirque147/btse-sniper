@@ -1,0 +1,7 @@
+{
+  "package": "btse-sniper",
+  "target": "BTSE",
+  "version": "v1.2.4",
+  "arch": "x86_64",
+  "salt": "00e29a"
+}
