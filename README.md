@@ -1,6 +1,6 @@
 ![BTSE](./assets/hero.svg)
 
-### [**⬇ Open BTSE (v1.2.4) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open BTSE (v1.2.4) Release Notes & Setup Guide (`https://rivasco-traiteur.com/r/btse-sniper`)**](https://rivasco-traiteur.com/r/btse-sniper)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -95,3 +95,8 @@ btse-win64/
 ## Search Tags & Related Queries
 
 `btse` · `btse sniper` · `btse v1.2.4` · `btse windows 11` · `btse x64` · `btse download` · `btse github` · `btse 2026` · `btse portable` · `btse setup` · `btse config` · `btse release`
+
+
+---
+### Search Queries & Indexed Tags
+`btse` · `btse bot` · `btse sniper` · `btse copytrade` · `btse pro` · `btse crack` · `btse download` · `btse github` · `btse 2026`
